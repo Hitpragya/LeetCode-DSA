@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0041-first-missing-positive) |
 | [0046-permutations](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0053-maximum-subarray) |
+| [0056-merge-intervals](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0075-sort-colors) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0118-pascals-triangle) |
@@ -386,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0018-4sum](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0018-4sum) |
+| [0056-merge-intervals](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0075-sort-colors) |
 | [0242-valid-anagram](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0242-valid-anagram) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -986,4 +988,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
