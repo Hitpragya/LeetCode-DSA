@@ -2,7 +2,7 @@ class Solution {
 public:
     bool judgeSquareSum(int c) {
         long long left = 0;
-        long long right = sqrt(c);
+        long long right = static_cast<long long>(sqrt(c));
 
         while (left <= right) {
             long long squareSum = left * left + right * right;
@@ -12,9 +12,9 @@ public:
             }
 
             if (squareSum < c) {
-                left++;
+                ++left;
             } else {
-                right--;
+                --right;
             }
         }
 
