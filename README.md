@@ -312,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0344-reverse-string) |
+| [0481-magical-string](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0481-magical-string) |
 | [0633-sum-of-square-numbers](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0633-sum-of-square-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -476,6 +477,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0301-remove-invalid-parentheses) |
 | [0344-reverse-string](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0344-reverse-string) |
 | [0459-repeated-substring-pattern](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0459-repeated-substring-pattern) |
+| [0481-magical-string](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0481-magical-string) |
 | [0482-license-key-formatting](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0482-license-key-formatting) |
 | [0520-detect-capital](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0520-detect-capital) |
 | [0678-valid-parenthesis-string](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0678-valid-parenthesis-string) |
