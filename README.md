@@ -482,6 +482,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0115-distinct-subsequences](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0115-distinct-subsequences) |
 | [0168-excel-sheet-column-title](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0171-excel-sheet-column-number) |
+| [0214-shortest-palindrome](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0214-shortest-palindrome) |
 | [0242-valid-anagram](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0257-binary-tree-paths) |
 | [0301-remove-invalid-parentheses](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0301-remove-invalid-parentheses) |
@@ -1022,6 +1023,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String Matching
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0214-shortest-palindrome) |
 | [0459-repeated-substring-pattern](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0459-repeated-substring-pattern) |
 | [0686-repeated-string-match](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0686-repeated-string-match) |
 | [0796-rotate-string](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0796-rotate-string) |
@@ -1029,11 +1031,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Z Algorithm
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0214-shortest-palindrome) |
 | [0459-repeated-substring-pattern](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0459-repeated-substring-pattern) |
 | [0686-repeated-string-match](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0686-repeated-string-match) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0214-shortest-palindrome) |
 | [0459-repeated-substring-pattern](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0459-repeated-substring-pattern) |
 | [0686-repeated-string-match](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0686-repeated-string-match) |
 ## Boyer–Moore String-Search Algorithm
@@ -1047,6 +1051,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Rolling Hash
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0214-shortest-palindrome) |
 | [3934-smallest-unique-subarray](https://github.com/Hitpragya/LeetCode-DSA/tree/master/3934-smallest-unique-subarray) |
 ## Suffix Array
 |  |
@@ -1055,6 +1060,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Function
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0214-shortest-palindrome) |
 | [3934-smallest-unique-subarray](https://github.com/Hitpragya/LeetCode-DSA/tree/master/3934-smallest-unique-subarray) |
 ## Least Common Multiple
 |  |
@@ -1116,4 +1122,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0493-reverse-pairs) |
+## Manacher
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0214-shortest-palindrome) |
 <!---LeetCode Topics End-->
