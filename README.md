@@ -507,6 +507,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [1392-longest-happy-prefix](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1392-longest-happy-prefix) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -1031,6 +1032,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0459-repeated-substring-pattern](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0459-repeated-substring-pattern) |
 | [0686-repeated-string-match](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0686-repeated-string-match) |
 | [0796-rotate-string](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0796-rotate-string) |
+| [1392-longest-happy-prefix](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1392-longest-happy-prefix) |
 | [2301-match-substring-after-replacement](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2301-match-substring-after-replacement) |
 ## Z Algorithm
 |  |
@@ -1038,12 +1040,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0214-shortest-palindrome](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0214-shortest-palindrome) |
 | [0459-repeated-substring-pattern](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0459-repeated-substring-pattern) |
 | [0686-repeated-string-match](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0686-repeated-string-match) |
+| [1392-longest-happy-prefix](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1392-longest-happy-prefix) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0214-shortest-palindrome) |
 | [0459-repeated-substring-pattern](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0459-repeated-substring-pattern) |
 | [0686-repeated-string-match](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0686-repeated-string-match) |
+| [1392-longest-happy-prefix](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1392-longest-happy-prefix) |
 ## Boyer–Moore String-Search Algorithm
 |  |
 | ------- |
@@ -1056,6 +1060,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0214-shortest-palindrome) |
+| [1392-longest-happy-prefix](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1392-longest-happy-prefix) |
 | [3934-smallest-unique-subarray](https://github.com/Hitpragya/LeetCode-DSA/tree/master/3934-smallest-unique-subarray) |
 ## Suffix Array
 |  |
@@ -1065,6 +1070,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0214-shortest-palindrome) |
+| [1392-longest-happy-prefix](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1392-longest-happy-prefix) |
 | [3934-smallest-unique-subarray](https://github.com/Hitpragya/LeetCode-DSA/tree/master/3934-smallest-unique-subarray) |
 ## Least Common Multiple
 |  |
