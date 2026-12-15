@@ -278,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2223-sum-of-scores-of-built-strings](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2223-sum-of-scores-of-built-strings) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Hitpragya/LeetCode-DSA/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Hitpragya/LeetCode-DSA/tree/master/3312-sorted-gcd-pair-queries) |
@@ -517,6 +518,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2213-longest-substring-of-one-repeating-character) |
+| [2223-sum-of-scores-of-built-strings](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2223-sum-of-scores-of-built-strings) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2409-count-days-spent-together) |
@@ -1033,6 +1035,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0686-repeated-string-match](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0686-repeated-string-match) |
 | [0796-rotate-string](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0796-rotate-string) |
 | [1392-longest-happy-prefix](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1392-longest-happy-prefix) |
+| [2223-sum-of-scores-of-built-strings](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2223-sum-of-scores-of-built-strings) |
 | [2301-match-substring-after-replacement](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2301-match-substring-after-replacement) |
 ## Z Algorithm
 |  |
@@ -1041,6 +1044,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0459-repeated-substring-pattern](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0459-repeated-substring-pattern) |
 | [0686-repeated-string-match](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0686-repeated-string-match) |
 | [1392-longest-happy-prefix](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1392-longest-happy-prefix) |
+| [2223-sum-of-scores-of-built-strings](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2223-sum-of-scores-of-built-strings) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
@@ -1048,6 +1052,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0459-repeated-substring-pattern](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0459-repeated-substring-pattern) |
 | [0686-repeated-string-match](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0686-repeated-string-match) |
 | [1392-longest-happy-prefix](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1392-longest-happy-prefix) |
+| [2223-sum-of-scores-of-built-strings](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2223-sum-of-scores-of-built-strings) |
 ## Boyer–Moore String-Search Algorithm
 |  |
 | ------- |
@@ -1061,16 +1066,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0214-shortest-palindrome](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0214-shortest-palindrome) |
 | [1392-longest-happy-prefix](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1392-longest-happy-prefix) |
+| [2223-sum-of-scores-of-built-strings](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2223-sum-of-scores-of-built-strings) |
 | [3934-smallest-unique-subarray](https://github.com/Hitpragya/LeetCode-DSA/tree/master/3934-smallest-unique-subarray) |
 ## Suffix Array
 |  |
 | ------- |
+| [2223-sum-of-scores-of-built-strings](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2223-sum-of-scores-of-built-strings) |
 | [3934-smallest-unique-subarray](https://github.com/Hitpragya/LeetCode-DSA/tree/master/3934-smallest-unique-subarray) |
 ## Hash Function
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0214-shortest-palindrome) |
 | [1392-longest-happy-prefix](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1392-longest-happy-prefix) |
+| [2223-sum-of-scores-of-built-strings](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2223-sum-of-scores-of-built-strings) |
 | [3934-smallest-unique-subarray](https://github.com/Hitpragya/LeetCode-DSA/tree/master/3934-smallest-unique-subarray) |
 ## Least Common Multiple
 |  |
