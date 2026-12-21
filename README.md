@@ -315,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [2076-process-restricted-friend-requests](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2097-valid-arrangement-of-pairs) |
 | [2685-count-the-number-of-complete-components](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2685-count-the-number-of-complete-components) |
@@ -1139,6 +1140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 ## Quicksort
 |  |
 | ------- |
