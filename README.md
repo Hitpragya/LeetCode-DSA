@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0836-rectangle-overlap](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0877-stone-game) |
 | [0932-beautiful-array](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0932-beautiful-array) |
+| [0952-largest-component-size-by-common-factor](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0952-largest-component-size-by-common-factor) |
 | [1140-stone-game-ii](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1201-ugly-number-iii) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1344-angle-between-hands-of-a-clock) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0877-stone-game) |
 | [0912-sort-an-array](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0912-sort-an-array) |
 | [0932-beautiful-array](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0932-beautiful-array) |
+| [0952-largest-component-size-by-common-factor](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0952-largest-component-size-by-common-factor) |
 | [1140-stone-game-ii](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1140-stone-game-ii) |
 | [1200-minimum-absolute-difference](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1200-minimum-absolute-difference) |
 | [1202-smallest-string-with-swaps](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1202-smallest-string-with-swaps) |
@@ -235,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0697-degree-of-an-array](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0697-degree-of-an-array) |
+| [0952-largest-component-size-by-common-factor](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0952-largest-component-size-by-common-factor) |
 | [1096-brace-expansion-ii](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1331-rank-transform-of-an-array) |
@@ -298,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0128-longest-consecutive-sequence) |
+| [0952-largest-component-size-by-common-factor](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0952-largest-component-size-by-common-factor) |
 | [1202-smallest-string-with-swaps](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1267-count-servers-that-communicate) |
@@ -628,6 +632,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0258-add-digits) |
+| [0952-largest-component-size-by-common-factor](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0952-largest-component-size-by-common-factor) |
 | [1201-ugly-number-iii](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Hitpragya/LeetCode-DSA/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -1176,4 +1181,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Hitpragya/LeetCode-DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Prime Factorization
+|  |
+| ------- |
+| [0952-largest-component-size-by-common-factor](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0952-largest-component-size-by-common-factor) |
 <!---LeetCode Topics End-->
