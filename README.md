@@ -251,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2301-match-substring-after-replacement) |
+| [2508-add-edges-to-make-degrees-of-all-nodes-even](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2508-add-edges-to-make-degrees-of-all-nodes-even) |
 | [2747-count-zero-request-servers](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -319,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [2076-process-restricted-friend-requests](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2097-valid-arrangement-of-pairs) |
+| [2508-add-edges-to-make-degrees-of-all-nodes-even](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2508-add-edges-to-make-degrees-of-all-nodes-even) |
 | [2685-count-the-number-of-complete-components](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/Hitpragya/LeetCode-DSA/tree/master/3310-remove-methods-from-project) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Hitpragya/LeetCode-DSA/tree/master/3532-path-existence-queries-in-a-graph-i) |
