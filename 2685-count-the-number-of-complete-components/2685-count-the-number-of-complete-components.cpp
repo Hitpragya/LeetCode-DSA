@@ -1,54 +1,62 @@
-#include <bits/stdc++.h>
-using namespace std;
+class DisjointSet {
+public:
+    explicit DisjointSet(int size) : parent(size), componentSize(size, 1) {
+        iota(parent.begin(), parent.end(), 0);
+    }
+
+    int findRoot(int vertex) {
+        while (parent[vertex] != vertex) {
+            parent[vertex] = parent[parent[vertex]];
+            vertex = parent[vertex];
+        }
+        return vertex;
+    }
+
+    void unite(int firstVertex, int secondVertex) {
+        int firstRoot = findRoot(firstVertex);
+        int secondRoot = findRoot(secondVertex);
+        if (firstRoot == secondRoot) {
+            return;
+        }
+        if (componentSize[firstRoot] < componentSize[secondRoot]) {
+            swap(firstRoot, secondRoot);
+        }
+        parent[secondRoot] = firstRoot;
+        componentSize[firstRoot] += componentSize[secondRoot];
+    }
+
+private:
+    vector<int> parent;
+    vector<int> componentSize;
+};
 
 class Solution {
 public:
     int countCompleteComponents(int n, vector<vector<int>>& edges) {
-        vector<vector<int>> adjacencyList(n);
-        for (const auto& edge : edges) {
-            int u = edge[0];
-            int v = edge[1];
-            adjacencyList[u].push_back(v);
-            adjacencyList[v].push_back(u);
+        DisjointSet disjointSet(n);
+        for (const vector<int>& edge : edges) {
+            disjointSet.unite(edge[0], edge[1]);
         }
 
-        vector<bool> visited(n, false);
-        int completeComponentsCount = 0;
+        vector<int> verticesPerRoot(n, 0);
+        vector<int> edgesPerRoot(n, 0);
+        for (int vertex = 0; vertex < n; ++vertex) {
+            ++verticesPerRoot[disjointSet.findRoot(vertex)];
+        }
+        for (const vector<int>& edge : edges) {
+            ++edgesPerRoot[disjointSet.findRoot(edge[0])];
+        }
 
-        for (int node = 0; node < n; ++node) {
-            if (visited[node]) {
+        int completeComponents = 0;
+        for (int vertex = 0; vertex < n; ++vertex) {
+            if (disjointSet.findRoot(vertex) != vertex) {
                 continue;
             }
-
-            int vertexCount = 0;
-            int degreeSum = 0;
-            dfs(node, adjacencyList, visited, vertexCount, degreeSum);
-
-            int edgeCount = degreeSum / 2;
-            int expectedEdges = vertexCount * (vertexCount - 1) / 2;
-
-            if (edgeCount == expectedEdges) {
-                ++completeComponentsCount;
+            const int vertices = verticesPerRoot[vertex];
+            if (edgesPerRoot[vertex] == vertices * (vertices - 1) / 2) {
+                ++completeComponents;
             }
         }
-
-        return completeComponentsCount;
-    }
-
-private:
-    void dfs(int node,
-             const vector<vector<int>>& adjacencyList,
-             vector<bool>& visited,
-             int& vertexCount,
-             int& degreeSum) {
-        visited[node] = true;
-        ++vertexCount;
-        degreeSum += static_cast<int>(adjacencyList[node].size());
-
-        for (int neighbor : adjacencyList[node]) {
-            if (!visited[neighbor]) {
-                dfs(neighbor, adjacencyList, visited, vertexCount, degreeSum);
-            }
-        }
+        return completeComponents;
     }
 };
