@@ -331,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0797-all-paths-from-source-to-target](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0797-all-paths-from-source-to-target) |
+| [1129-shortest-path-with-alternating-colors](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1129-shortest-path-with-alternating-colors) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1311-get-watched-videos-by-your-friends](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1311-get-watched-videos-by-your-friends) |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
@@ -647,6 +648,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0672-bulb-switcher-ii](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0672-bulb-switcher-ii) |
 | [0797-all-paths-from-source-to-target](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0797-all-paths-from-source-to-target) |
 | [1096-brace-expansion-ii](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1096-brace-expansion-ii) |
+| [1129-shortest-path-with-alternating-colors](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1129-shortest-path-with-alternating-colors) |
 | [1202-smallest-string-with-swaps](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1254-number-of-closed-islands) |
