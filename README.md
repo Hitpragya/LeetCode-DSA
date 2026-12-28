@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0697-degree-of-an-array](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0697-degree-of-an-array) |
 | [0704-binary-search](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0815-bus-routes](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0815-bus-routes) |
 | [0835-image-overlap](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0835-image-overlap) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0877-stone-game](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0877-stone-game) |
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0697-degree-of-an-array](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0697-degree-of-an-array) |
+| [0815-bus-routes](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0815-bus-routes) |
 | [0952-largest-component-size-by-common-factor](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0952-largest-component-size-by-common-factor) |
 | [1096-brace-expansion-ii](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1202-smallest-string-with-swaps) |
@@ -647,6 +649,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0463-island-perimeter) |
 | [0672-bulb-switcher-ii](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0672-bulb-switcher-ii) |
 | [0797-all-paths-from-source-to-target](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0797-all-paths-from-source-to-target) |
+| [0815-bus-routes](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0815-bus-routes) |
 | [1096-brace-expansion-ii](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1096-brace-expansion-ii) |
 | [1129-shortest-path-with-alternating-colors](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1129-shortest-path-with-alternating-colors) |
 | [1202-smallest-string-with-swaps](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1202-smallest-string-with-swaps) |
