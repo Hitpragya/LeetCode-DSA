@@ -345,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2065-maximum-path-quality-of-a-graph](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2065-maximum-path-quality-of-a-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2097-valid-arrangement-of-pairs) |
+| [2203-minimum-weighted-subgraph-with-the-required-paths](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2203-minimum-weighted-subgraph-with-the-required-paths) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2508-add-edges-to-make-degrees-of-all-nodes-even](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2508-add-edges-to-make-degrees-of-all-nodes-even) |
 | [2685-count-the-number-of-complete-components](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2685-count-the-number-of-complete-components) |
@@ -860,6 +861,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1882-process-tasks-using-servers) |
+| [2203-minimum-weighted-subgraph-with-the-required-paths](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2203-minimum-weighted-subgraph-with-the-required-paths) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Hitpragya/LeetCode-DSA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3691-maximum-total-subarray-value-ii](https://github.com/Hitpragya/LeetCode-DSA/tree/master/3691-maximum-total-subarray-value-ii) |
@@ -1127,6 +1129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0743-network-delay-time) |
+| [2203-minimum-weighted-subgraph-with-the-required-paths](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2203-minimum-weighted-subgraph-with-the-required-paths) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Hitpragya/LeetCode-DSA/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Monotonic Queue
 |  |
