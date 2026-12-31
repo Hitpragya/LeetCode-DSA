@@ -349,6 +349,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2203-minimum-weighted-subgraph-with-the-required-paths](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2203-minimum-weighted-subgraph-with-the-required-paths) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2508-add-edges-to-make-degrees-of-all-nodes-even](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2508-add-edges-to-make-degrees-of-all-nodes-even) |
+| [2642-design-graph-with-shortest-path-calculator](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2642-design-graph-with-shortest-path-calculator) |
 | [2685-count-the-number-of-complete-components](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/Hitpragya/LeetCode-DSA/tree/master/3310-remove-methods-from-project) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Hitpragya/LeetCode-DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
@@ -864,6 +865,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1882-process-tasks-using-servers](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1882-process-tasks-using-servers) |
 | [2203-minimum-weighted-subgraph-with-the-required-paths](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2203-minimum-weighted-subgraph-with-the-required-paths) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2642-design-graph-with-shortest-path-calculator](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2642-design-graph-with-shortest-path-calculator) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Hitpragya/LeetCode-DSA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3691-maximum-total-subarray-value-ii](https://github.com/Hitpragya/LeetCode-DSA/tree/master/3691-maximum-total-subarray-value-ii) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Hitpragya/LeetCode-DSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -1022,6 +1024,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0303-range-sum-query-immutable](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0303-range-sum-query-immutable) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Hitpragya/LeetCode-DSA/tree/master/1357-apply-discount-every-n-orders) |
+| [2642-design-graph-with-shortest-path-calculator](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2642-design-graph-with-shortest-path-calculator) |
 ## Queue
 |  |
 | ------- |
@@ -1131,6 +1134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0743-network-delay-time](https://github.com/Hitpragya/LeetCode-DSA/tree/master/0743-network-delay-time) |
 | [2203-minimum-weighted-subgraph-with-the-required-paths](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2203-minimum-weighted-subgraph-with-the-required-paths) |
+| [2642-design-graph-with-shortest-path-calculator](https://github.com/Hitpragya/LeetCode-DSA/tree/master/2642-design-graph-with-shortest-path-calculator) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Hitpragya/LeetCode-DSA/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Monotonic Queue
 |  |
